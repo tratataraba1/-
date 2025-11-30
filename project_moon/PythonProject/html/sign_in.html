@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Регестрация</title>
+    <link rel="stylesheet" href="{{url_for('static',path='css/style_sign_in.css')}}">
+</head>
+<body>
+    <div class="grid">
+        <div class="content">
+            <form method="post" action="sendForm">
+                <h1>Авторизация</h1>
+                <label for = "first_name">Логин</label><br>
+                <input class="input_text" type="text" name="first_name" id="first_name" placeholder="Enter text" required><br>
+                <label for="password">Пароль</label><br>
+                <input class="input_text" type="text" name="password" id="password" placeholder="Enter text" required><br>
+                <input class="input_button" type="submit">
+                <p>{{user}}</p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

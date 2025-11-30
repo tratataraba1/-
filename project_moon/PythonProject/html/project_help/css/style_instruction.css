@@ -1,0 +1,34 @@
+body{
+    font-family:Arial,sans-serif;
+    margin:0;
+}
+h1{
+    grid-column-start:2;
+    grid-column-end:3;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 700px 1fr;
+    grid-template-rows:1fr 500px 1fr;
+    place-items: center;
+}
+.content{
+    display:grid;
+    grid-column-start:2;
+    grid-column-end:3;
+    grid-row-start:2;
+    grid-row-end:3;
+    grid-template-rows:repeat(2, 40px 100px);
+    gap:20px;
+}
+#lobe_button{
+    border-radius:25px;
+    color:black;
+    background-color: white;
+    border:1px solid;
+    width:80px;
+    height:20px;
+    font-size: 10px;
+    position: absolute; top: 0; left: 0;
+}

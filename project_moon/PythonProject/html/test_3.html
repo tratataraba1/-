@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Плюс-Минус</title>
+    <link rel="stylesheet" href="{{url_for('static',path='css/style_test_3.css')}}">
+</head>
+<body>
+    <div class="top"><a href="/" id="a1">Главная</a><a href="/result" id="a2">Результат</a><a href="/sign_in" id="a3">Авторизация</a><a class="login">{{login}}</a></div>
+    <div class="grid">
+        <h1>Плюс-Минус</h1>
+        <div id="field_color"><h2 id="number">0</h2></div>
+        <div method="post" id="result">
+            <input type="text" name="result" id="answer" required>
+            <button onclick="examination()">Отправить</button>
+            <p id="wait">Ожидайте</p>
+        </div>
+    </div>
+</body>
+<script src="{{url_for('static',path='js/test_3.js')}}">
+</script>
+</html>

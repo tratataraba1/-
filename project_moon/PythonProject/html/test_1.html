@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Цветовой тест</title>
+    <link rel="stylesheet" href="{{url_for('static',path='css/style_test_1.css')}}">
+</head>
+<body>
+    <div class="top"><a href="/" id="a1">Главная</a><a href="/result" id="a2">Результат</a><a href="/sign_in" id="a3">Авторизация</a><a class="login">{{login}}</a></div>
+    <div class="grid">
+        <h1>Пятнашки</h1>
+        <div id="field_color"></div>
+        <div class="content">
+        <button class="button" id="button_1" onclick = "request_style('rgb(255, 0, 0)',0)">Красный</button>
+        <button class="button" id="button_4" onclick = "request_style('rgb(0, 255, 0)',1)">Зелёный</button>
+        <button class="button" id="button_2" onclick = "request_style('rgb(255, 142, 0)',2)">Оранжевый</button>
+        <button class="button" id="button_5" onclick = "request_style('rgb(0, 255, 226)',3)">Голубой</button>
+        <button class="button" id="button_6" onclick = "request_style('rgb(0, 0, 255)',4)">Синий</button>
+        <button class="button" id="button_3" onclick = "request_style('rgb(255, 248, 0)',5)">Жёлтый</button>
+        <button class="button" id="button_7" onclick = "request_style('rgb(195, 0, 255)',6)">Фиолетовый</button>
+        <button class="button" id="button_8" onclick = "request_style('rgb(0, 0, 0)',7)">Чёрный</button>
+        </div>
+    </div>
+</body>
+<script src="{{url_for('static',path='js/test_1.js')}}">
+</script>
+</html>

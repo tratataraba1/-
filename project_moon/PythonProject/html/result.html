@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Результаты опроса</title>
+    <link rel="stylesheet" href="{{url_for('static',path='css/style_result.css')}}">
+</head>
+<body>
+    <div class="top"><a href="/" id="a1">Главная</a><a href="/result" id="a2">Результат</a><a href="/sign_in" id="a3">Авторизация</a><a class="login">{{login}}</a></div>
+    <div class="grid">
+        <a id="a_leaderboard"><button>Ваши результаты</button></a>
+        <h1>Ваш результат:</h1>
+        <div class="leaderboard">
+        </div>
+        <div class="content">
+            <p>Лучшее время:</p>
+            <h2>{{time}}</h2>
+            <p>Оценка:</p><h2>Venom</h2>
+            <p>Описание, советы:</p>
+        </div>
+    </div>
+</body>
+<script src ="{{url_for('static',path='js/result.js')}}"></script>
+</html>

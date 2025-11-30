@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="css/style_strup_test.css">
+</head>
+<body>
+    <div class="grid">
+        <a href="main.html"><button id="lobe_button">Вернуться</button></a>
+        <h1>Тест Струпа</h1>
+        <div class="content">
+            <h2 style="color:rgb(0,0,0)" id="answer_string">Зелёный</h2>
+            <button onclick="answer(1)" id="button_true">Верно</button>
+            <button onclick="answer(0)" id="button_false">Неверно</button>
+            <p id="return_str"></p>
+        </div>
+    </div>
+</body>
+<script>
+    answer_string = document.getElementById('answer_string')
+    return_str = document.getElementById('return_str')
+    arr_color = ['rgb(255, 0, 0)','rgb(0, 255, 0)','rgb(0, 0, 255)']
+    arr_string_color = ['Красный','Зелёный','Синий']
+    function random_str(){
+        answer_string.textContent = arr_string_color[Math.floor(Math.random() * arr_string_color.length)]
+        answer_string.style.color = arr_color[Math.floor(Math.random() * arr_color.length)]
+    }
+    random_str()
+    function answer(bool_num){
+        color_str = window.getComputedStyle( answer_string ,null).getPropertyValue('color')
+        if(bool_num == 1){
+            if (color_str == arr_color[0] && answer_string.textContent == arr_string_color[0]){
+                return_str.textContent = 'Ответ верен'
+            }else if (color_str == arr_color[1] && answer_string.textContent == arr_string_color[1]){
+                return_str.textContent = 'Ответ верен'
+            }else if (color_str == arr_color[2] && answer_string.textContent == arr_string_color[2]){
+                return_str.textContent = 'Ответ верен'
+            }else{
+                return_str.textContent = 'Ответ неверен'
+            }
+        }else{
+            if (color_str != arr_color[0] && answer_string.textContent != arr_string_color[0]){
+                return_str.textContent = 'Ответ верен'
+            }else if (color_str != arr_color[1] && answer_string.textContent != arr_string_color[1]){
+                return_str.textContent = 'Ответ верен'
+            }else if (color_str != arr_color[2] && answer_string.textContent != arr_string_color[2]){
+                return_str.textContent = 'Ответ верен'
+            }else{
+                return_str.textContent = 'Ответ неверен'
+            }
+        }
+        random_str()
+    }
+</script>
+</html>

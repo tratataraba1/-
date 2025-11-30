@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="css/style_test_2.css">
+
+</head>
+<body>
+    <h2 id="search_number">1</h2>
+    <div class="wrapper">
+        <button onclick="search(0)">1</button>
+        <button onclick="search(1)">1</button>
+        <button onclick="search(2)">1</button>
+    </div>
+    <p id="answer"></p>
+</body>
+<script>
+    search_number = document.getElementById('search_number')
+    button = document.getElementsByTagName('button')
+    answer = document.getElementById('answer')
+    console.log(button)
+    function random_number(){
+        for (let i = 0; i<button.length;i++){
+            button[i].textContent = Math.floor(Math.random() * 1001)
+        }
+        search_number.textContent = button[Math.floor(Math.random() * button.length)].textContent
+    }
+    random_number()
+    function search(num){
+        if(search_number.textContent == button[num].textContent){
+            answer.textContent = 'Верно'
+            random_number()
+        }
+        else{
+            answer.textContent = 'Неверно'
+        }
+    }
+</script>
+</html>

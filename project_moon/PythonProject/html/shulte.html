@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тест шульте</title>
+    <link rel="stylesheet" href="{{url_for('static',path='css/style_test_shulte.css')}}">
+</head>
+<body>
+    <audio id="speed" src="{{url_for('static',path='audio/Kordhell_-_Murder_In_My_Mind_73962603.mp3')}}" loop>
+    </audio>
+    <audio id="slow" src="{{url_for('static',path='audio/torrential-annoying-heavy-rain.mp3')}}" loop>
+    </audio>
+    <div class="top"><a href="/" id="a1">Главная</a><a href="/result" id="a2">Результат</a><a href="/sign_in" id="a3">Авторизация</a><a class="login">{{login}}</a></div>
+    <div class="grid">
+        <h1>Тест Шульте</h1>
+        <div class="menu">
+            <p id="number_p">Выберите число:</p>
+            <h2 id="get_number">0</h2>
+            <p id="time_string">Время: 00:00:00</p>
+            <div id="start">
+                <button onclick="start_shulte()" id="button_start">Старт</button>
+                <form id="form">
+                    <label for="hard">Усложнение:</label>
+                    <select id="hard" name="hard">
+                    <option value="non">Без усложнений</option>
+                    <option value="speed_song">Быстрая музыка</option>
+                    <option value="slow_song">Звуки дождя</option>
+                    </select>
+                </form>
+            </div>
+        </div>
+        <div class="wrapper">
+            <button class="button" onclick="click_button(0)" id="left_top_button">1</button>
+            <button class="button" onclick="click_button(1)">1</button>
+            <button class="button" onclick="click_button(2)">1</button>
+            <button class="button" onclick="click_button(3)">1</button>
+            <button class="button" onclick="click_button(4)" id="right_top_button">1</button>
+            <button class="button" onclick="click_button(5)">1</button>
+            <button class="button" onclick="click_button(6)">1</button>
+            <button class="button" onclick="click_button(7)">1</button>
+            <button class="button" onclick="click_button(8)">1</button>
+            <button class="button" onclick="click_button(9)">1</button>
+            <button class="button" onclick="click_button(10)">1</button>
+            <button class="button" onclick="click_button(11)">1</button>
+            <button class="button" onclick="click_button(12)">1</button>
+            <button class="button" onclick="click_button(13)">1</button>
+            <button class="button" onclick="click_button(14)">1</button>
+            <button class="button" onclick="click_button(15)">1</button>
+            <button class="button" onclick="click_button(16)">1</button>
+            <button class="button" onclick="click_button(17)">1</button>
+            <button class="button" onclick="click_button(18)">1</button>
+            <button class="button" onclick="click_button(19)">1</button>
+            <button class="button" onclick="click_button(20)" id="left_bottom_button">1</button>
+            <button class="button" onclick="click_button(21)">1</button>
+            <button class="button" onclick="click_button(22)">1</button>
+            <button class="button" onclick="click_button(23)">1</button>
+            <button class="button" onclick="click_button(24)" id="right_bottom_button">1</button>
+        </div>
+    </div>
+</body>
+<script src="{{url_for('static',path='js/shulte.js')}}">
+</script>
+</html>

@@ -1,0 +1,13 @@
+.wrapper{
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+    grid-auto-rows:100px;
+    border-radius:3px;
+}
+button{
+    font-size:20px;
+}
+p{
+    margin:auto;
+    width:30px;
+}
